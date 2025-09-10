@@ -1,0 +1,142 @@
+{
+  "heading": "Coordinate Plane",
+  "topics": [
+    {
+      "heading": "Coordinate Plane",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which of the given 4 points has the coordinates (0,-4)?"],
+    "options": [{"text": "w"}, {"text": "X"}, {"text": "Y"}, {"text": "Z"}],
+    "answer": 3,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which of the given 4 points has the coordinates (0,2)?"],
+    "options": [{"text": "W"}, {"text": "X"}, {"text": "Y"}, {"text": "Z"}],
+    "answer": 0,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of the given 4 points has the coordinates (0,1)?"],
+    "options": [{"text": "W"}, {"text": "X"}, {"text": "Y"}, {"text": "Z"}],
+    "answer": 1,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["If point B(4, b) is located on the x-axis, then b ="],
+    "options": [{"text": "-4"}, {"text": "4"}, {"text": "0"}, {"text": "1"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["What are the coordinates of a point in Quadrant III, 3 units from the x-axis and 5 units from the y-axis?"],
+    "options": [{"text": "(-3, -5)"}, {"text": "(3, 5)"}, {"text": "(-5, -3)"}, {"text": "(-5, 3)"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["If point A(a, -5) is located on the y-axis, then a ="],
+    "options": [{"text": "0"}, {"text": "-5"}, {"text": "5"}, {"text": "-1"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["What are the coordinates of a point in Quadrant IV, 4 units from the x-axis and 2 units from the y-axis?"],
+    "options": [{"text": "(2, -4)"}, {"text": "(-2, -4)"}, {"text": "(4, -2)"}, {"text": "(-4, -2)"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["A rectangle has its bottom-left corner at (1, 2) and top-right corner at (6, 7). What are the coordinates of the bottom-right corner?"],
+    "options": [{"text": "(1, 7)"}, {"text": "(6, 2)"}, {"text": "(2, 6)"}, {"text": "(5, 5)"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Locate the coffee shop."],
+    "options": [{"text": "(4,4)"}, {"text": "(-4,4)"}, {"text": "(4,-4)"}, {"text": "(-4,-4)"}],
+    "answer": 0,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["A square has vertices at (2, 2), (6, 2), (6, 6), and (2, 6). What is the side length of the square?"],
+    "options": [{"text": "2 units"}, {"text": "3 units"}, {"text": "4 units"}, {"text": "6 units"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["A rectangle has vertices at (–3, –2), (5, –2), (5, 1), and (–3, 1). What is the length of its longer side?"],
+    "options": [{"text": "8 units"}, {"text": "6 units"}, {"text": "4 units"}, {"text": "7 units"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["A robot starts at (0, 0) and follows these movements:<br> Moves 4 units right, Moves 3 units up, Moves 2 units left, Moves 1 unit down.<br> What are the robot's final coordinates?"],
+    "options": [{"text": "(2, 2)"}, {"text": "(4, 3)"}, {"text": "(3, 1)"}, {"text": "(2, 3)"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["A square has one vertex at (2, 2) and another at (6, 2). If the square lies in the first quadrant, what are the possible coordinates of the remaining two vertices?"],
+    "options": [{"text": "(2, 6) and (6, 6)"}, {"text": "(3, 4) and (5, 6)"}, {"text": "(1, 2) and (1, 6)"}, {"text": "(4, 4) and (6, 6)"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["If a player starts at (1,1) and follows a pattern moving in a spiral:<br> Up 5, Right 5, Down 4, Left 4, Up 3, Right 3.<br> Where do they end up?"],
+    "options": [{"text": "(4,5)"}, {"text": "(3,4)"}, {"text": "(2,2)"}, {"text": "(5,5)"}],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["Which axis does the point (-7, 0) lie on?"],
+    "options": [{"text": "X-axis"}, {"text": "Y-axis"}, {"text": "Origin"}, {"text": "None of these"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["Hannah starts at (1,2) and moves:<br> Up 7, Down 7, Left 7, Right 7.<br> At which point does she finish?"],
+    "options": [{"text": "(4,3)"}, {"text": "(1,2)"}, {"text": "(3,2)"}, {"text": "(5,2)"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["What is the y-coordinate of the given point?"],
+    "options": [{"text": "4"}, {"text": "-4"}, {"text": "0"}, {"text": "None of these"}],
+    "answer": 2,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 18,
+    "question": ["Rose starts at position A1 and moves the counter repeatedly up, right, down and left, by 2 less squares each time. The steps are:<br> Up 10, Right 8, Down 6, Left 4, Up 2.<br> On which square does Rose finish?"],
+    "options": [{"text": "E5"}, {"text": "E7"}, {"text": "F7"}, {"text": "D8"}],
+    "answer": 1,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 19,
+    "question": ["What are the coordinates of Q?"],
+    "options": [{"text": "(6,3)"}, {"text": "(8,4)"}, {"text": "(3,2)"}, {"text": "(5,2)"}],
+    "answer": 0,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 20,
+    "question": ["Which of the following coordinate locates the point Q?"],
+    "options": [{"text": "(2,5)"}, {"text": "(6,5)"}, {"text": "(5,6)"}, {"text": "(4,5)"}],
+    "answer": 3,
+    "image": "./assests/images/question/8.png"
+  }
+]
+
+
+
+
+    }
+  ]
+}
